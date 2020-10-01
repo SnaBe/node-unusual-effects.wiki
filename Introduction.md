@@ -2,4 +2,4 @@ This module was made to make it easier for you to work with the many [Unusual ef
 
 I'll continue to add more features, methods and support for the newest effects. Feel free to create an issue, if you find any bugs or have a suggestion for a new feature.
 
-Click [here](https://github.com/SnaBe/node-unusual-effects/wiki/Setup) to continue reading.
+Click [here](https://github.com/SnaBe/node-unusual-effects/wiki/Installing-&-importing-the-module) to continue reading.
