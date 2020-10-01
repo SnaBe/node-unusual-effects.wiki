@@ -2,11 +2,11 @@ Once you've got an idea for a project that would include the module, you can beg
 
 First, you should navigate to your project folder.
 
-`cd C:\path\to\my-project-folder`
+`$ cd C:\path\to\my-project-folder`
 
 In the same command prompt, you can use the `npm i` command to install the module.
 
-`npm i unusual-effects`
+`$ npm i unusual-effects`
 
 After that, you should see a node_modules folder in your project folder. This indicates that the module and its dependencies have successfully been installed. 
 
@@ -16,4 +16,4 @@ To import the module for your project, start by creating a new .js file. I've ca
 const Unusual = require('unusual-effects');
 ```
 
-Now that you've imported the module, you can go back to [initializing the module](https://github.com/SnaBe/node-unusual-effects/wiki/Setup#initialization) or work with its [methods](https://github.com/SnaBe/node-unusual-effects/wiki/Methods).
+Now that you've imported the module, you can go on to work with its [methods](https://github.com/SnaBe/node-unusual-effects/wiki/Methods).
