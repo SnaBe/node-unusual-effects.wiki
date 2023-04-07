@@ -13,7 +13,7 @@ Below is a `CommonJS` example:
 const { getEffectImages } = require('unusual-effects');
 ```
 
-A list of exported functions and types is available [here](https://github.com/SnaBe/node-unusual-effects/wiki/Functions-and-Types).
+A list of exported functions and types is available [here](https://github.com/SnaBe/node-unusual-effects/wiki#functions-and-types).
 
 ## Functions and Types
 Most of the functions use primitive JavaScript types, however, a few use custom interfaces to represent objects and have been made available through TypeScript imports. 
@@ -44,7 +44,7 @@ Returns an [GetEffectImagesResponse](https://github.com/SnaBe/node-unusual-effec
 Returns an [GetEffectFromObjectResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L69) object containing the effect's `name`, `standardized name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
 
 ## Examples
-For now, there are some examples available in the [test](https://github.com/SnaBe/node-unusual-effects/tree/master/test/test.js) directory. 
+For now, there are some examples available in the [test](https://github.com/SnaBe/node-unusual-effects/blob/master/test/test.js) directory. 
 
 ## Support 
 Feel free to create an issue if you need to report any bugs or have a suggestion for a new feature.
