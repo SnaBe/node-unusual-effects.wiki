@@ -5,7 +5,7 @@ A Node.js wrapper for Team Fortress 2's Unusual particle effects.
 When you `require()` the module, the [`isUnusual`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L86), [`findEffectByName`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L93), [`findEffectById`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L100), [`getEffectImages`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L107) and [`getEffectImages`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L114) functions are returned.
 This page lists all parameters and types available for each function.
 
-However, you can also require individual functions and types exported from the module using destructuring.
+However, you can also require individual functions and types exported by the module using destructuring.
 
 Below is a `CommonJS` example:
 ```js
