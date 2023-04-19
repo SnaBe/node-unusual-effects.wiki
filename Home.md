@@ -36,12 +36,12 @@ Returns the `name` of the Unusual effect matching the `id` parameter, otherwise 
 ### getEffectImages (effect)
 * `effect` - Any Unusual effect name (string) or id (Number).
 
-Returns an [GetEffectImagesResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L58) object containing the effect's `name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
+Returns a [GetEffectImagesResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L58) object containing the effect's `name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
 
 ### getEffectFromObject (item)
 * `item` - An [EconItem object](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L2) that represents an item within the Steam economy.
 
-Returns an [GetEffectFromObjectResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L69) object containing the effect's `name`, `standardized name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
+Returns a [GetEffectFromObjectResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L69) object containing the effect's `name`, `standardized name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
 
 ## Examples
 For now, there are some examples available in the [test](https://github.com/SnaBe/node-unusual-effects/blob/master/test/test.js) directory. 
