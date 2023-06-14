@@ -29,20 +29,35 @@ Get all the Unusual effects currently available in-game.
 
 Returns an array of [Unusual effect objects](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12).
 
-### findEffectByName (effect)
-* `effect` - The name of the Unusual effect.
-
-Returns the `id` matching the `effect` parameter, otherwise `null`.
-
-### findEffectById (id)
+### getEffectById (id)
+Get the Unusual effect whose `id` property matches the specified string or number.
 * `id` - The `id` of the Unusual effect.
 
-Returns the `name` of the Unusual effect matching the `id` parameter, otherwise `null`.
+Returns an [Unusual effect object](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12) matching the specified `id`, or null if no matching Unusual was found.
+
+### getEffectByName (effect)
+Get the Unusual effect whose `name` property matches the specified string.
+* `effect` - The `name` of the Unusual effect.
+
+Returns an [Unusual effect object](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12) matching the specified `effect`, or null if no matching Unusual was found.
+
+### getEffectsByType (type)
+Get all the Unusual effects whose `type` property matches the specified string.
+* `type` - The `type` of in-game item that an Unusual effect is associated with.
+
+Returns an array of [Unusual effect objects](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12) matching the specified `type`.
+
+### getEffectsBySeries (series)
+Get all the Unusual effects whose `series` property matches the specified string.
+* `series` - The series of crates or cases that an Unusual effect is associated with.
+
+Returns an array of [Unusual effect objects](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12) matching the specified `series`.
 
 ### getEffectFromObject (item)
-* `item` - An [EconItem object](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L2) that represents an item within the Steam economy.
+Get an Unusual effect from an [`EconItem`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L39) object.
+* `item` - An [`EconItem`](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L39) object that represents an item within the Steam economy.
 
-Returns a [GetEffectFromObjectResponse](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L69) object containing the effect's `name`, `standardized name`, `id` and links to the `particle effects` on Backpack.tf, otherwise `null`.
+Returns an [Unusual effect object](https://github.com/SnaBe/node-unusual-effects/blob/master/index.d.ts#L12) matching the specified `item`, or null if no matching Unusual was found.
 
 ## Examples
 For now, there are some examples available in the [test](https://github.com/SnaBe/node-unusual-effects/blob/master/test/test.js) directory. 
